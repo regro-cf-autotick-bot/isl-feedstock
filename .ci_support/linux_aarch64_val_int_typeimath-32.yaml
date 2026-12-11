@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -19,7 +21,7 @@ docker_image:
 gmp:
 - '6'
 imath:
-- 3.2.2
+- 3.2.3
 target_platform:
 - linux-aarch64
 val_int_type:
